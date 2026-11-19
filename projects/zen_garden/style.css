@@ -1,0 +1,15 @@
+/*
+  ITD110 Zen Garden Project
+  Your name: Mira :)
+  Your design concept (one sentence): I want to make a pretty website that 
+  students can use to find information about their school, and enjoyo looking 
+  at. 
+
+  All of your CSS goes in this file.
+*/
+
+@font-face {
+       font-family: 'Akaya Telivigala';
+       src: url('../../AkayaTelivigala-ConverterHQ.woff') format('woff');
+ }
+    

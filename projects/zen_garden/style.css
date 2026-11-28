@@ -8,8 +8,31 @@
   All of your CSS goes in this file.
 */
 
+body {
+font-size: 1rem;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+background-color: aquamarine;
+}
+header { grid-area: head; }
+nav    { grid-area: menu; }
+main   { grid-area: main; }
+footer { grid-area: foot; }
+
+#quick-links-list {
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}
+
+/* On small screens: one column, with everything stacked */
+@media (max-width: 600px) {
+}
+
 @font-face {
        font-family: 'Akaya Telivigala';
        src: url('../../AkayaTelivigala-ConverterHQ.woff') format('woff');
  }
-    

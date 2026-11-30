@@ -1,25 +1,27 @@
 /*
   ITD110 Zen Garden Project
   Your name: Mira :)
-  Your design concept (one sentence): I want to make a pretty website that 
-  students can use to find information about their school, and enjoyo looking 
-  at. 
+  Your design concept (one sentence): I want to make a website that will appeal to evil sorcerers who wish to enchant the school (and do very evil things)
 
   All of your CSS goes in this file.
 */
-
+@font-face {
+       font-family: 'Blaka-Regular'    
+       src: url('Blaka-Regular.woff') format('woff'); 
+ }
+ 
 body {
-font-size: 1rem;
-   display: flex;
+   font-family: 'Blaka-Regular';
+    font-size: 1rem;
+ display: flex;
    align-items: center;
    justify-content: center;
    flex-direction: column;
-background-color: aquamarine;
+background-color: rgb(2, 1, 61);
+color: white;
 }
-header { grid-area: head; }
-nav    { grid-area: menu; }
-main   { grid-area: main; }
-footer { grid-area: foot; }
+
+
 
 #quick-links-list {
     display:flex;
@@ -32,7 +34,31 @@ footer { grid-area: foot; }
 @media (max-width: 600px) {
 }
 
-@font-face {
-       font-family: 'Akaya Telivigala';
-       src: url('../../AkayaTelivigala-ConverterHQ.woff') format('woff');
- }
+nav ul {
+       display: flex;
+       list-style: none;
+        align-items: center;
+        padding: 10px;
+      margin 20px;
+      background-color: powderblue;
+      justify-content: center;
+  }
+    nav a {
+        display: inline-block;
+r        padding: 10px 20px;
+        border: 2px solid;
+        border-radius: 4px;
+        text-decoration: none;
+    }
+    nav a:hover {
+        background-color: grey;
+        border-color: white;
+    }
+
+
+#branding {
+    background-color: powderblue;
+    display: flex;
+   size: 1rem;
+}
+

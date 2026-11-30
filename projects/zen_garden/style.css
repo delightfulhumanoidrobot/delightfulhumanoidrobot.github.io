@@ -6,7 +6,7 @@
   All of your CSS goes in this file.
 */
 @font-face {
-       font-family: 'Blaka-Regular'    
+       font-family: 'Blaka-Regular';    
        src: url('Blaka-Regular.woff') format('woff'); 
  }
  
@@ -44,8 +44,8 @@ nav ul {
       justify-content: center;
   }
     nav a {
-        display: inline-block;
-r        padding: 10px 20px;
+        display: flex;
+        padding: 10px 20px;
         border: 2px solid;
         border-radius: 4px;
         text-decoration: none;

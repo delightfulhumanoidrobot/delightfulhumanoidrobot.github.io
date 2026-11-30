@@ -15,7 +15,7 @@ body {
     font-size: 1rem;
  display: flex;
    align-items: center;
-   justify-content: center;
+   justify-content: left;
    flex-direction: column;
 background-color: rgb(2, 1, 61);
 color: white;
@@ -44,21 +44,20 @@ nav ul {
       justify-content: center;
   }
     nav a {
+        color: black;
         display: flex;
         padding: 10px 20px;
         border: 2px solid;
-        border-radius: 4px;
         text-decoration: none;
     }
     nav a:hover {
-        background-color: grey;
-        border-color: white;
+        background-color: black;
     }
 
 
 #branding {
     background-color: powderblue;
     display: flex;
-   size: 1rem;
+   size: 10px;
 }
 

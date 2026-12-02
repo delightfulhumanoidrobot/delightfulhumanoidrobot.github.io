@@ -8,10 +8,9 @@
 @font-face {
        font-family: 'Blaka-Regular';    
        src: url('Blaka-Regular.woff') format('woff'); 
- }
- 
+ } 
 body {
-   font-family: 'Blaka-Regular';
+   font-family: 'Palatino';
     font-size: 1rem;
  display: flex;
    align-items: center;
@@ -20,37 +19,39 @@ body {
 background-color: rgb(2, 1, 61);
 color: white;
 }
-
+h1, h2, h3 {
+font-family: 'Blaka-Regular'; 
+}
 
 
 #quick-links-list {
     display:flex;
     flex-direction:row;
-    justify-content: center;
-    align-items: center;
+    justify-content: left;
+    align-items: left;
 }
 
 /* On small screens: one column, with everything stacked */
 @media (max-width: 600px) {
 }
 
-nav ul {
+#utility- av ul {
        display: flex;
        list-style: none;
         align-items: center;
-        padding: 10px;
-      margin 20px;
+        padding: 5px;
+      margin 5px;
       background-color: powderblue;
       justify-content: center;
   }
-    nav a {
+    #utility-nav a {
         color: black;
         display: flex;
         padding: 10px 20px;
         border: 2px solid;
         text-decoration: none;
     }
-    nav a:hover {
+   #utility-nav a:hover {
         background-color: black;
     }
 
@@ -60,4 +61,21 @@ nav ul {
     display: flex;
    size: 10px;
 }
-
+#news {
+    display: grid;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+#news img { display: block; width: 100%; }
+#news article { border: 1px groove limegreen; border-radius: 8px; overflow: hidden; }
+.card-list { 
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-template-rows: 1fr 1fr;
+  gap: 1rem;
+ padding: 2rem; 
+}
+a {
+    color: limegreen;
+}

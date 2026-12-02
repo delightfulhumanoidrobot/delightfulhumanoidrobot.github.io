@@ -13,7 +13,7 @@ body {
    font-family: 'Palatino';
     font-size: 1rem;
  display: flex;
-   align-items: center;
+   align-items: left;
    justify-content: left;
    flex-direction: column;
 background-color: rgb(2, 1, 61);
@@ -23,6 +23,20 @@ h1, h2, h3 {
 font-family: 'Blaka-Regular'; 
 }
 
+#disclaimer {
+    display: flex;
+    font-family: 'Courier New';
+    justify-content: left;
+    align-items: left;
+    flex-direction: column;
+    background-color: red;
+    color: black;
+    width: 25%;
+    left: auto;
+    border: 3px groove white;
+    overflow: hidden;
+    border-radius: 16px;
+    }
 
 #quick-links-list {
     display:flex;

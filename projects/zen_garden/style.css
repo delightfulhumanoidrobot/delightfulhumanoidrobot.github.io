@@ -35,7 +35,7 @@ font-family: 'Blaka-Regular';
 @media (max-width: 600px) {
 }
 
-#utility- av ul {
+#utility-nav ul {
        display: flex;
        list-style: none;
         align-items: center;

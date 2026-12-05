@@ -8,9 +8,14 @@
 @font-face {
        font-family: 'Blaka-Regular';    
        src: url('Blaka-Regular.woff') format('woff'); 
- } 
+ }
+  @font-face {
+       font-family: 'Akaya Telivigala';
+        src: url('../../AkayaTelivigala-ConverterHQ.woff') format('woff');
+      }
+
 body {
-   font-family: 'Palatino';
+   font-family: 'Akaya Telivigala';
     font-size: 1rem;
  display: flex;
    align-items: left;
@@ -24,7 +29,9 @@ font-family: 'Blaka-Regular';
 }
 #top {
     display: flex;
-    gap: 16px;
+    align: center;
+    flex-direction: row;
+    gap: 3rem;
 }
 
 #disclaimer {
@@ -48,7 +55,7 @@ font-family: 'Blaka-Regular';
     flex-direction: column;
     background-color: grey;
    color: white;
-   font-size: 50px;
+   font-size: 3rem;
   width: 25%;
   right: auto;
   border: 5px outset white;
@@ -64,9 +71,28 @@ font-family: 'Blaka-Regular';
   justify-content: center;
 }
 
+#main-nav ul {
+    display: grid;
+    list-style: none;
+    align-items: center;
+    padding: 5px;
+    margin: 5px;
+    justify-content: space-between;
+    grid-auto-flow: column;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-rows: 1fr 1fr;
+    }
+   #main-nav a {
+         color: white;
+         display: grid;
+         padding: 10px 20px;
+         border: 2px solid;
+         text-decoration: none;
+     }
 
 #quick-links-list {
-    display:flex;
+    display: flex;
     flex-direction:row;
     justify-content: left;
     align-items: left;
@@ -81,7 +107,7 @@ font-family: 'Blaka-Regular';
        list-style: none;
         align-items: center;
         padding: 5px;
-      margin 5px;
+      margin: 5px;
       background-color: powderblue;
       justify-content: center;
   }
@@ -101,6 +127,8 @@ font-family: 'Blaka-Regular';
     background-color: powderblue;
     display: flex;
    size: 10px;
+   justify-content: center;
+   align-items: center;
 }
 #news {
     display: grid;

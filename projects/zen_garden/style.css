@@ -15,7 +15,7 @@
       }
 
 body {
-   font-family: 'Akaya Telivigala';
+   font-family: 'Akaya Telivigala', 'Courier New', 'Arial';
     font-size: 1rem;
  display: flex;
    align-items: left;
@@ -25,7 +25,7 @@ background-color: rgb(2, 1, 61);
 color: white;
 }
 h1, h2, h3 {
-font-family: 'Blaka-Regular'; 
+font-family: 'Blaka-Regular', 'Copperplate Gothic Bold', 'Georgia'; 
 }
 
 #top {
@@ -231,6 +231,7 @@ height: 10vh;
 a {
     color: limegreen;
     text-decoration: none;
+    text-shadow: 0 0 10px white;
 }
 .read-more {
     display: flex;

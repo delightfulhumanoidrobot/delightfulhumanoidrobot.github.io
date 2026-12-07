@@ -27,6 +27,7 @@ color: white;
 h1, h2, h3 {
 font-family: 'Blaka-Regular'; 
 }
+
 #top {
     display: flex;
     align: center;
@@ -141,13 +142,29 @@ font-family: 'Blaka-Regular';
          font-size: 3vw;
      }
 
-
-
-#quick-links-list {
+.event-title {
     display: flex;
-    flex-direction: row;
-    justify-content: left;
-    align-items: left;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-list {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 2vw;
+    list-style: none;
+    gap: 2vw;
+}
+
+.quick-link-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    height: 3vw;
+    gap: 1rem;
+    height: auto;
+    list-style: none;
+    text-align: center;
 }
 
 .button {
@@ -235,6 +252,7 @@ a {
 }
 a:active {
     color: black;
+    background-color: black;
 }
 @media (max-width: 600px) {
 #disclaimer {

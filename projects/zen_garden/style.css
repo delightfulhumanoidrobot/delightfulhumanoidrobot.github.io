@@ -39,7 +39,7 @@ font-family: 'Blaka-Regular';
     font-family: 'Courier New';
     justify-content: left;
     align-items: left;
-    flex-direction: row;
+    flex-direction: column;
     background-color: red;
     color: black;
     width: 50%;

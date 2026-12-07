@@ -182,6 +182,10 @@ font-family: 'Blaka-Regular';
    justify-content: center;
    align-items: center;
 }
+#branding img {
+width: 30vw;
+height: 10vh;
+}
 #news {
     display: grid;
     box-sizing: border-box;

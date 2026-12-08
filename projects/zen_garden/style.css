@@ -87,6 +87,14 @@ font-family: 'Blaka-Regular', 'Copperplate Gothic Bold', 'Georgia';
          border: 2px solid;
          text-decoration: none;
      }
+     #main-nav li > ul {
+         display: none;
+     }
+     #main-nav li:hover > ul {
+         display: block
+     }
+
+
      #hero {
          width: fit-content;
          position: relative;
@@ -164,7 +172,7 @@ font-family: 'Blaka-Regular', 'Copperplate Gothic Bold', 'Georgia';
     gap: 1rem;
     height: auto;
     list-style: none;
-    text-align: center;
+    font-size: 0;
 }
 
 .button {
@@ -229,7 +237,7 @@ height: 10vh;
  padding: 2rem; 
 }
 a {
-    color: limegreen;
+    color: gold;
     text-decoration: none;
     text-shadow: 0 0 10px white;
 }
@@ -255,6 +263,20 @@ a:active {
     color: black;
     background-color: black;
 }
+#site-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+footer {
+    color: gold
+}
+#site-footer img {
+    width: 10vw;
+    height: auto;
+}
+#school-contact {
+    text-decoration: underline;
+    
 @media (max-width: 600px) {
 #disclaimer {
     display: flex;

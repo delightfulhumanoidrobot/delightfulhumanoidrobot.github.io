@@ -15,7 +15,7 @@
       }
 
 body {
-   font-family: 'Akaya Telivigala', 'Courier New', 'Arial';
+   font-family: 'Akaya Telivigala', 'Courier New', 'Arial', 'Serif';
     font-size: 1rem;
  display: flex;
    align-items: left;
@@ -25,7 +25,7 @@ background-color: rgb(2, 1, 61);
 color: white;
 }
 h1, h2, h3 {
-font-family: 'Blaka-Regular', 'Copperplate Gothic Bold', 'Georgia'; 
+font-family: 'Blaka-Regular', 'Copperplate Gothic Bold', 'Georgia', 'Arial', 'Serif'; 
 }
 
 #top {
@@ -268,15 +268,22 @@ a:active {
     grid-template-columns: 1fr 1fr;
 }
 footer {
-    color: gold
+    color: gold;
+    background-color: darkgreen;
 }
 #site-footer img {
-    width: 10vw;
+    width: 20vw;
     height: auto;
 }
 #school-contact {
     text-decoration: underline;
-    
+    font-size: 5vw;
+}
+#footer-nav ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
 @media (max-width: 600px) {
 #disclaimer {
     display: flex;

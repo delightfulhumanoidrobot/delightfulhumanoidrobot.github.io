@@ -241,7 +241,7 @@ a {
     text-decoration: none;
     text-shadow: 0 0 10px white;
 }
-.read-more {
+.read-more, .more-link {
     display: flex;
     font-size: 5vw;
       padding: 10px 20px;
@@ -254,7 +254,7 @@ a {
      justify-content: center;
      
 }
-.read-more:active {
+.read-more:active, .more-link:active {
     background-color: black;
     color: black;
     border: 3px groove black;
@@ -265,24 +265,38 @@ a:active {
 }
 #site-footer {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 50vw 50vw;
+    max-width: 100%;
 }
 footer {
     color: gold;
     background-color: darkgreen;
 }
 #site-footer img {
-    width: 20vw;
+    width: 10vw;
     height: auto;
+    margin: 2vw;
 }
 #school-contact {
     text-decoration: underline;
-    font-size: 5vw;
+    font-size: 3vw;
 }
 #footer-nav ul {
     list-style: none;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    font-size: 2vw;
+}
+#district-contact {
+    font-size: 3vw;
+}
+#district-contact img {
+    width: 20vw;
+    background-color: limegreen;
+}
+#legal {
+    width: 90vw;
+    align-items: center;
 }
 @media (max-width: 600px) {
 #disclaimer {
